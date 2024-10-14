@@ -12,3 +12,5 @@ Meeting 03.10.2024
 
 3. Plan Sprint 1 :
 - 
+## Architecture Diagram
+![Architecture Diagram-2024-10-14-1036](https://github.com/user-attachments/assets/f4ade534-5c3b-477d-9c90-545ff73d9307)
