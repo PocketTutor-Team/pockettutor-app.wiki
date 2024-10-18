@@ -10,3 +10,5 @@ Individuals:
 
 https://docs.google.com/spreadsheets/d/1pq-oGACRXGyX-yYXR0ueEkDnId1w4yaC4Lp5hJAlsLw/edit?gid=1879341638#gid=1879341638
 
+Alexis A : https://docs.google.com/spreadsheets/d/1noQuiu3jO0ti7Fzm3MQ4S4qcMpFYVIbKbKEONzHWkUU/edit?usp=sharing
+
