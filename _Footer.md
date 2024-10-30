@@ -1,3 +1,4 @@
 Fix the credential bug:
 
 checked the code if implementation is done properly: https://medium.com/@vats.com/integrate-credential-manager-with-google-sign-in-in-kotlin-607214bf8be8, based on this link our implementation is almost the same.
+rechecked the code from the official website where the code was inspired from: https://developer.android.com/identity/sign-in/credential-manager-siwg, seems to be fine.
