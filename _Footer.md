@@ -9,4 +9,6 @@ Rechecked the code from the official firebase website: https://firebase.google.c
 
 Tried to put the SHA-256 on firebase but doesn't change anything. (I'm desperate)
 
-Looked at: https://proandroiddev.com/google-sign-in-with-credential-manager-c54762376170, but doesn't seem to help.
+Looked at: https://proandroiddev.com/google-sign-in-with-credential-manager-c54762376170,
+ https://developers.google.com/identity/sign-in/android/legacy-sign-in,
+ but doesn't seem to help.
