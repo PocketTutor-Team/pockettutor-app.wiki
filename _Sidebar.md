@@ -6,6 +6,8 @@ Team Retro:
 https://docs.google.com/spreadsheets/d/1roYg5jA_88spkF-8_JxI6vDkdGPTFPdSZFAYy5e4Cpk/edit?gid=172655871#gid=172655871
 
 Individuals:
+
+Philipp Glaser
 https://docs.google.com/spreadsheets/d/1vjNZJ0MxxSqk8ZYUlDZqLkh58uptBGMtoCztPtUl8c4/edit?gid=794930405#gid=794930405
 
 Maik Pasquier
