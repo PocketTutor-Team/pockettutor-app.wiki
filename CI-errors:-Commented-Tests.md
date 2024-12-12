@@ -21,3 +21,32 @@
     assert(capturedSciper.length <= 6) { "SCIPER input should not exceed 6 digits" }
   }
 ```
+
+## Commented during sprint 9
+
+### app/src/androidTest/java/com/github/se/project/ui/certification/EpflVerificationCardTest.kt
+```
+@Test
+  fun cardShowsSuccessState() {
+    val successResult =
+        VerificationResult.Success(
+            firstName = "John",
+            lastName = "Doe",
+            academicLevel = AcademicLevel.BA1,
+            section = Section.IN)
+
+    composeTestRule.setContent {
+      EpflVerificationCard(
+          sciper = "123456",
+          onSciperChange = {},
+          verificationState = CertificationViewModel.VerificationState.Success(successResult),
+          onVerifyClick = {},
+          onResetVerification = {})
+    }
+
+    composeTestRule.waitForIdle()
+
+    composeTestRule.onNodeWithText("Verified as John Doe").assertExists()
+    composeTestRule.onNodeWithText("IN - BA1").assertExists()
+  }
+```
